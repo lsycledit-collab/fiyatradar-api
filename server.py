@@ -1,4 +1,4 @@
-import json
+server_py = '''import json
 import os
 import time
 import urllib.parse
@@ -12,6 +12,7 @@ app = FastAPI(title="FiyatRadar AI API")
 
 DATA_FILE = Path(__file__).with_name("offers.json")
 CATALOG_FILES = [
+    "catalog_merged_180.json",
     "catalog.json",
     "catalog1.json",
     "catalog2.json",
@@ -206,7 +207,7 @@ def gemini_lookup_store_prices(query: str, category: str, stores: list[str]) -> 
         with urllib.request.urlopen(req, timeout=18) as resp:
             payload = json.loads(resp.read().decode("utf-8"))
             parts = payload.get("candidates", [{}])[0].get("content", {}).get("parts", [])
-            text = "\n".join(p.get("text", "") for p in parts if isinstance(p, dict)).strip()
+            text = "\\n".join(p.get("text", "") for p in parts if isinstance(p, dict)).strip()
             start, end = text.find("["), text.rfind("]")
             if start == -1 or end == -1:
                 return [], "parse_error"
@@ -233,8 +234,7 @@ def gemini_lookup_store_prices(query: str, category: str, stores: list[str]) -> 
 def build_catalog(offers: list[dict[str, Any]]) -> list[dict[str, Any]]:
     groups: dict[str, dict[str, Any]] = {}
     for row in offers:
-        ok, _ = gemini_verify(row)
-        if not ok:
+        if float(row.get("price") or 0) <= 0:
             continue
         gid = row["groupId"]
         g = groups.setdefault(
@@ -284,6 +284,17 @@ def root() -> dict[str, str]:
 @app.get("/catalog")
 def get_catalog() -> list[dict[str, Any]]:
     return build_catalog(RAW_OFFERS)
+
+
+@app.get("/debug/stats")
+def debug_stats() -> dict[str, Any]:
+    existing = [f for f in CATALOG_FILES if Path(__file__).with_name(f).exists()]
+    catalog = build_catalog(RAW_OFFERS)
+    return {
+        "existing_catalog_files": existing,
+        "raw_offers_count": len(RAW_OFFERS),
+        "groups_count": len(catalog),
+    }
 
 
 @app.get("/brands")
@@ -370,3 +381,9 @@ def add_offer(offer: OfferIn) -> dict[str, Any]:
     RAW_OFFERS.append(row)
     save_offers(RAW_OFFERS)
     return {"accepted": True, "reason": f"{reason} (kaydedildi)"}
+'''
+
+with open("server.py", "w", encoding="utf-8") as f:
+    f.write(server_py.lstrip())
+
+print("Saved server.py successfully")
