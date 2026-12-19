@@ -11,12 +11,20 @@ from pydantic import BaseModel
 app = FastAPI(title="FiyatRadar AI API")
 
 DATA_FILE = Path(__file__).with_name("offers.json")
+CATALOG_FILES = [
+    "catalog.json",
+    "catalog1.json",
+    "catalog2.json",
+    "catalog3.json",
+    "catalog4.json",
+]
 CACHE_TTL_SECONDS = 60 * 60 * 6
 
 BRAND_DIRECTORY: dict[str, list[str]] = {
     "MARKET": ["BİM", "A101", "ŞOK", "Migros", "CarrefourSA", "Macrocenter", "File Market"],
     "ELEKTRONİK": ["Trendyol", "Hepsiburada", "Amazon TR", "Teknosa", "MediaMarkt", "Vatan Bilgisayar", "İtopya", "N11"],
     "GİYİM": ["LC Waikiki", "Mavi", "Koton", "DeFacto", "Zara", "Mango", "Boyner", "FLO"],
+    "KOZMETİK": ["Gratis", "Watsons", "Rossmann", "Sephora"],
     "YEMEK": ["GetirYemek", "Trendyol Yemek", "Yemeksepeti", "Kahve Dünyası", "Starbucks", "Espressolab"],
 }
 
@@ -72,11 +80,69 @@ INITIAL_OFFERS: list[dict[str, Any]] = [
 ]
 
 
+def _catalog_files_to_offers() -> list[dict[str, Any]]:
+    converted: list[dict[str, Any]] = []
+    now_ts = int(time.time())
+    seen_keys: set[tuple[str, str, str]] = set()
+    for fname in CATALOG_FILES:
+        path = Path(__file__).with_name(fname)
+        if not path.exists():
+            continue
+        try:
+            items = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if not isinstance(items, list):
+            continue
+        for g in items:
+            if not isinstance(g, dict):
+                continue
+            gid = str(g.get("id", "")).strip()
+            title = str(g.get("groupTitle", "")).strip()
+            cat = str(g.get("category", "MARKET")).strip()
+            emoji = str(g.get("emoji", "🏷️")).strip()
+            for v in g.get("variants") or []:
+                if not isinstance(v, dict):
+                    continue
+                vid = str(v.get("id", f"{gid}_v1"))
+                vlabel = str(v.get("label", "Standart"))
+                avg = float(v.get("avg30Days") or 0.0)
+                for o in v.get("offers") or []:
+                    if not isinstance(o, dict):
+                        continue
+                    price = float(o.get("price") or 0.0)
+                    if price <= 0:
+                        continue
+                    store = str(o.get("storeName", "Mağaza")).strip()
+                    dedup_key = (gid, vid, store)
+                    if dedup_key in seen_keys:
+                        continue
+                    seen_keys.add(dedup_key)
+                    converted.append({
+                        "groupId": gid,
+                        "groupTitle": title,
+                        "category": cat,
+                        "emoji": emoji,
+                        "variantId": vid,
+                        "variantLabel": vlabel,
+                        "avg30Days": avg,
+                        "storeName": store,
+                        "price": price,
+                        "channel": str(o.get("channel", "Online")),
+                        "lastChecked": str(o.get("lastChecked", "catalog")),
+                        "updatedAt": now_ts,
+                    })
+    return converted
+
+
 def save_offers(offers: list[dict[str, Any]]) -> None:
     DATA_FILE.write_text(json.dumps(offers, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def load_offers() -> list[dict[str, Any]]:
+    from_catalogs = _catalog_files_to_offers()
+    if from_catalogs:
+        return from_catalogs
     if not DATA_FILE.exists():
         save_offers(INITIAL_OFFERS)
         return list(INITIAL_OFFERS)
