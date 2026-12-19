@@ -120,6 +120,186 @@
     ]}]
   },
   {
+    "id": "elektronik_011",
+    "groupTitle": "Apple Watch Series 10",
+    "category": "ELEKTRONİK",
+    "emoji": "⌚",
+    "variants": [{"id": "elektronik_011_v1", "label": "42 mm GPS", "avg30Days": 18499.0, "offers": [
+      {"storeName": "Trendyol", "price": 16899.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 17199.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 16699.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 17999.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_012",
+    "groupTitle": "Samsung Galaxy Watch 7",
+    "category": "ELEKTRONİK",
+    "emoji": "⌚",
+    "variants": [{"id": "elektronik_012_v1", "label": "40 mm", "avg30Days": 8499.0, "offers": [
+      {"storeName": "Trendyol", "price": 7499.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 7699.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 7399.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 8299.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_013",
+    "groupTitle": "ASUS TUF Gaming A15 Laptop",
+    "category": "ELEKTRONİK",
+    "emoji": "💻",
+    "variants": [{"id": "elektronik_013_v1", "label": "RTX 4060 / 16 GB", "avg30Days": 49999.0, "offers": [
+      {"storeName": "Trendyol", "price": 46999.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 47499.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 46499.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 49499.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_014",
+    "groupTitle": "Lenovo IdeaPad Slim 3",
+    "category": "ELEKTRONİK",
+    "emoji": "💻",
+    "variants": [{"id": "elektronik_014_v1", "label": "15.6 İnç / 512 GB", "avg30Days": 21999.0, "offers": [
+      {"storeName": "Trendyol", "price": 19499.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 19899.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 19299.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 21499.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_015",
+    "groupTitle": "Samsung Odyssey G5 Monitör",
+    "category": "ELEKTRONİK",
+    "emoji": "🖥️",
+    "variants": [{"id": "elektronik_015_v1", "label": "27 İnç 165Hz", "avg30Days": 9499.0, "offers": [
+      {"storeName": "Trendyol", "price": 8299.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 8499.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 8199.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 9199.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_016",
+    "groupTitle": "Kingston NV2 NVMe SSD",
+    "category": "ELEKTRONİK",
+    "emoji": "💾",
+    "variants": [{"id": "elektronik_016_v1", "label": "1 TB", "avg30Days": 2899.0, "offers": [
+      {"storeName": "Trendyol", "price": 2499.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 2599.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 2449.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 2799.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_017",
+    "groupTitle": "Logitech MX Master 3S Mouse",
+    "category": "ELEKTRONİK",
+    "emoji": "🖱️",
+    "variants": [{"id": "elektronik_017_v1", "label": "Kablosuz", "avg30Days": 4899.0, "offers": [
+      {"storeName": "Trendyol", "price": 4299.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 4399.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 4199.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 4799.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_018",
+    "groupTitle": "JBL Charge 5 Hoparlör",
+    "category": "ELEKTRONİK",
+    "emoji": "🔊",
+    "variants": [{"id": "elektronik_018_v1", "label": "Taşınabilir", "avg30Days": 6999.0, "offers": [
+      {"storeName": "Trendyol", "price": 6199.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 6299.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 6099.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 6799.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_019",
+    "groupTitle": "Anker PowerCore Powerbank",
+    "category": "ELEKTRONİK",
+    "emoji": "🔋",
+    "variants": [{"id": "elektronik_019_v1", "label": "20.000 mAh", "avg30Days": 1899.0, "offers": [
+      {"storeName": "Trendyol", "price": 1599.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 1649.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 1549.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 1849.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_020",
+    "groupTitle": "Spigen GaN Hızlı Şarj Adaptörü",
+    "category": "ELEKTRONİK",
+    "emoji": "🔌",
+    "variants": [{"id": "elektronik_020_v1", "label": "65W USB-C", "avg30Days": 1499.0, "offers": [
+      {"storeName": "Trendyol", "price": 1249.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 1299.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 1199.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 1449.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_021",
+    "groupTitle": "Karaca Hatır Türk Kahve Makinesi",
+    "category": "ELEKTRONİK",
+    "emoji": "☕",
+    "variants": [{"id": "elektronik_021_v1", "label": "Çift Cezve", "avg30Days": 2899.0, "offers": [
+      {"storeName": "Trendyol", "price": 2449.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 2499.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 2399.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 2799.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_022",
+    "groupTitle": "Philips Azur Buharlı Ütü",
+    "category": "ELEKTRONİK",
+    "emoji": "♨️",
+    "variants": [{"id": "elektronik_022_v1", "label": "3000W", "avg30Days": 4299.0, "offers": [
+      {"storeName": "Trendyol", "price": 3699.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 3799.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 3599.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 4149.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_023",
+    "groupTitle": "Dyson Supersonic Saç Kurutma",
+    "category": "ELEKTRONİK",
+    "emoji": "💨",
+    "variants": [{"id": "elektronik_023_v1", "label": "HD07", "avg30Days": 18999.0, "offers": [
+      {"storeName": "Trendyol", "price": 16499.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 16999.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 16299.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 18499.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_024",
+    "groupTitle": "TP-Link Deco Wi-Fi Mesh",
+    "category": "ELEKTRONİK",
+    "emoji": "📡",
+    "variants": [{"id": "elektronik_024_v1", "label": "AX3000 2'li", "avg30Days": 6499.0, "offers": [
+      {"storeName": "Trendyol", "price": 5699.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 5799.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 5599.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 6299.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "elektronik_025",
+    "groupTitle": "PlayStation 5 Slim Dijital",
+    "category": "ELEKTRONİK",
+    "emoji": "🎮",
+    "variants": [{"id": "elektronik_025_v1", "label": "1 TB", "avg30Days": 26999.0, "offers": [
+      {"storeName": "Trendyol", "price": 24499.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Hepsiburada", "price": 24999.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Amazon TR", "price": 23999.0, "channel": "Online", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "MediaMarkt", "price": 26499.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
     "id": "market_001",
     "groupTitle": "Sütaş Tam Yağlı Süt",
     "category": "MARKET",
@@ -237,6 +417,186 @@
       {"storeName": "A101", "price": 259.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
       {"storeName": "ŞOK", "price": 265.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
       {"storeName": "Migros", "price": 309.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_011",
+    "groupTitle": "Pınar Beyaz Peynir",
+    "category": "MARKET",
+    "emoji": "🧀",
+    "variants": [{"id": "market_011_v1", "label": "500 g", "avg30Days": 175.0, "offers": [
+      {"storeName": "BİM", "price": 149.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 154.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 157.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 184.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_012",
+    "groupTitle": "Sütaş Kaşar Peyniri",
+    "category": "MARKET",
+    "emoji": "🧀",
+    "variants": [{"id": "market_012_v1", "label": "400 g", "avg30Days": 189.0, "offers": [
+      {"storeName": "BİM", "price": 162.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 168.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 171.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 199.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_013",
+    "groupTitle": "Keskinoğlu Gezen Tavuk Yumurta",
+    "category": "MARKET",
+    "emoji": "🥚",
+    "variants": [{"id": "market_013_v1", "label": "30'lu M Boy", "avg30Days": 195.0, "offers": [
+      {"storeName": "BİM", "price": 169.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 174.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 177.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 204.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_014",
+    "groupTitle": "Kırlangıç Ayçiçek Yağı",
+    "category": "MARKET",
+    "emoji": "🌻",
+    "variants": [{"id": "market_014_v1", "label": "5 Litre", "avg30Days": 425.0, "offers": [
+      {"storeName": "BİM", "price": 389.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 395.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 399.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 449.0, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_015",
+    "groupTitle": "Barilla Spagetti Makarna",
+    "category": "MARKET",
+    "emoji": "🍝",
+    "variants": [{"id": "market_015_v1", "label": "500 g", "avg30Days": 46.0, "offers": [
+      {"storeName": "BİM", "price": 38.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 40.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 41.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 49.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_016",
+    "groupTitle": "Söke Un",
+    "category": "MARKET",
+    "emoji": "🌾",
+    "variants": [{"id": "market_016_v1", "label": "2 kg", "avg30Days": 74.0, "offers": [
+      {"storeName": "BİM", "price": 62.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 64.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 66.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 78.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_017",
+    "groupTitle": "Marmarabirlik Siyah Zeytin",
+    "category": "MARKET",
+    "emoji": "🫒",
+    "variants": [{"id": "market_017_v1", "label": "500 g", "avg30Days": 159.0, "offers": [
+      {"storeName": "BİM", "price": 135.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 139.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 142.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 169.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_018",
+    "groupTitle": "Balparmak Çiçek Balı",
+    "category": "MARKET",
+    "emoji": "🍯",
+    "variants": [{"id": "market_018_v1", "label": "460 g", "avg30Days": 249.0, "offers": [
+      {"storeName": "BİM", "price": 215.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 222.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 226.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 264.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_019",
+    "groupTitle": "Mehmet Efendi Türk Kahvesi",
+    "category": "MARKET",
+    "emoji": "☕",
+    "variants": [{"id": "market_019_v1", "label": "100 g", "avg30Days": 72.0, "offers": [
+      {"storeName": "BİM", "price": 59.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 62.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 64.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 76.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_020",
+    "groupTitle": "Yayla Kırmızı Mercimek",
+    "category": "MARKET",
+    "emoji": "🍲",
+    "variants": [{"id": "market_020_v1", "label": "1 kg", "avg30Days": 79.0, "offers": [
+      {"storeName": "BİM", "price": 66.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 69.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 71.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 84.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_021",
+    "groupTitle": "Pril Limon Bulaşık Deterjanı",
+    "category": "MARKET",
+    "emoji": "🫧",
+    "variants": [{"id": "market_021_v1", "label": "750 ml", "avg30Days": 89.0, "offers": [
+      {"storeName": "BİM", "price": 74.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 77.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 79.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 94.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_022",
+    "groupTitle": "Duru Sıvı Sabun",
+    "category": "MARKET",
+    "emoji": "🧼",
+    "variants": [{"id": "market_022_v1", "label": "500 ml", "avg30Days": 65.0, "offers": [
+      {"storeName": "BİM", "price": 52.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 55.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 57.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 69.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_023",
+    "groupTitle": "Solo Kağıt Havlu",
+    "category": "MARKET",
+    "emoji": "🧻",
+    "variants": [{"id": "market_023_v1", "label": "12'li", "avg30Days": 185.0, "offers": [
+      {"storeName": "BİM", "price": 154.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 159.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 162.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 196.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_024",
+    "groupTitle": "Ülker Çikolatalı Gofret",
+    "category": "MARKET",
+    "emoji": "🍫",
+    "variants": [{"id": "market_024_v1", "label": "10'lu Paket", "avg30Days": 82.0, "offers": [
+      {"storeName": "BİM", "price": 68.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 71.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 73.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 87.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "market_025",
+    "groupTitle": "Erikli Doğal Kaynak Suyu",
+    "category": "MARKET",
+    "emoji": "💧",
+    "variants": [{"id": "market_025_v1", "label": "12 x 0.5 L", "avg30Days": 89.0, "offers": [
+      {"storeName": "BİM", "price": 74.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "A101", "price": 77.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "ŞOK", "price": 79.0, "channel": "Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Migros", "price": 94.95, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
     ]}]
   },
   {
@@ -360,6 +720,186 @@
     ]}]
   },
   {
+    "id": "giyim_011",
+    "groupTitle": "LC Waikiki Polo Yaka Tişört",
+    "category": "GİYİM",
+    "emoji": "👕",
+    "variants": [{"id": "giyim_011_v1", "label": "Pike", "avg30Days": 590.0, "offers": [
+      {"storeName": "LC Waikiki", "price": 449.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Mavi", "price": 799.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Koton", "price": 499.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "DeFacto", "price": 469.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_012",
+    "groupTitle": "Mavi Jake Jean Pantolon",
+    "category": "GİYİM",
+    "emoji": "👖",
+    "variants": [{"id": "giyim_012_v1", "label": "Regular Fit", "avg30Days": 1549.0, "offers": [
+      {"storeName": "Mavi", "price": 1449.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "LC Waikiki", "price": 1199.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Koton", "price": 1249.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "DeFacto", "price": 1149.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_013",
+    "groupTitle": "Koton Midi Günlük Elbise",
+    "category": "GİYİM",
+    "emoji": "👗",
+    "variants": [{"id": "giyim_013_v1", "label": "Standart", "avg30Days": 1050.0, "offers": [
+      {"storeName": "Koton", "price": 849.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "LC Waikiki", "price": 799.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "DeFacto", "price": 769.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Mavi", "price": 1299.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_014",
+    "groupTitle": "DeFacto Eşofman Altı",
+    "category": "GİYİM",
+    "emoji": "🏃",
+    "variants": [{"id": "giyim_014_v1", "label": "Jogger", "avg30Days": 760.0, "offers": [
+      {"storeName": "DeFacto", "price": 569.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "LC Waikiki", "price": 599.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Koton", "price": 649.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Mavi", "price": 999.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_015",
+    "groupTitle": "LC Waikiki Kaşe Kaban",
+    "category": "GİYİM",
+    "emoji": "🧥",
+    "variants": [{"id": "giyim_015_v1", "label": "Kışlık", "avg30Days": 2650.0, "offers": [
+      {"storeName": "LC Waikiki", "price": 2099.0, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Koton", "price": 2249.0, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "DeFacto", "price": 1999.0, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Mavi", "price": 3299.0, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_016",
+    "groupTitle": "Mavi Oversize Tişört",
+    "category": "GİYİM",
+    "emoji": "👕",
+    "variants": [{"id": "giyim_016_v1", "label": "Relax", "avg30Days": 690.0, "offers": [
+      {"storeName": "Mavi", "price": 649.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "LC Waikiki", "price": 399.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Koton", "price": 449.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "DeFacto", "price": 419.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_017",
+    "groupTitle": "Koton Triko Hırka",
+    "category": "GİYİM",
+    "emoji": "🧶",
+    "variants": [{"id": "giyim_017_v1", "label": "Standart", "avg30Days": 890.0, "offers": [
+      {"storeName": "Koton", "price": 749.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "LC Waikiki", "price": 699.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "DeFacto", "price": 679.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Mavi", "price": 1149.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_018",
+    "groupTitle": "DeFacto Keten Gömlek",
+    "category": "GİYİM",
+    "emoji": "👔",
+    "variants": [{"id": "giyim_018_v1", "label": "Yazlık", "avg30Days": 840.0, "offers": [
+      {"storeName": "DeFacto", "price": 649.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "LC Waikiki", "price": 669.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Koton", "price": 719.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Mavi", "price": 1129.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_019",
+    "groupTitle": "LC Waikiki Beyaz Sneaker",
+    "category": "GİYİM",
+    "emoji": "👟",
+    "variants": [{"id": "giyim_019_v1", "label": "Günlük", "avg30Days": 1450.0, "offers": [
+      {"storeName": "LC Waikiki", "price": 1149.0, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "DeFacto", "price": 1099.0, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Koton", "price": 1249.0, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Mavi", "price": 1799.0, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_020",
+    "groupTitle": "Mavi Deri Kemer",
+    "category": "GİYİM",
+    "emoji": "🪢",
+    "variants": [{"id": "giyim_020_v1", "label": "Standart", "avg30Days": 690.0, "offers": [
+      {"storeName": "Mavi", "price": 629.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "LC Waikiki", "price": 399.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Koton", "price": 449.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "DeFacto", "price": 419.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_021",
+    "groupTitle": "Koton Omuz Çantası",
+    "category": "GİYİM",
+    "emoji": "👜",
+    "variants": [{"id": "giyim_021_v1", "label": "Standart", "avg30Days": 720.0, "offers": [
+      {"storeName": "Koton", "price": 599.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "LC Waikiki", "price": 549.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "DeFacto", "price": 529.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Mavi", "price": 949.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_022",
+    "groupTitle": "DeFacto Triko Bere",
+    "category": "GİYİM",
+    "emoji": "🧢",
+    "variants": [{"id": "giyim_022_v1", "label": "Tek Ebat", "avg30Days": 260.0, "offers": [
+      {"storeName": "DeFacto", "price": 199.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "LC Waikiki", "price": 209.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Koton", "price": 229.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Mavi", "price": 399.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_023",
+    "groupTitle": "LC Waikiki Pamuklu Çorap",
+    "category": "GİYİM",
+    "emoji": "🧦",
+    "variants": [{"id": "giyim_023_v1", "label": "5'li Paket", "avg30Days": 290.0, "offers": [
+      {"storeName": "LC Waikiki", "price": 219.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "DeFacto", "price": 229.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Koton", "price": 249.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Mavi", "price": 399.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_024",
+    "groupTitle": "Koton Güneş Gözlüğü",
+    "category": "GİYİM",
+    "emoji": "🕶️",
+    "variants": [{"id": "giyim_024_v1", "label": "UV400", "avg30Days": 740.0, "offers": [
+      {"storeName": "Koton", "price": 599.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "LC Waikiki", "price": 549.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "DeFacto", "price": 569.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Mavi", "price": 999.99, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
+    "id": "giyim_025",
+    "groupTitle": "DeFacto Klasik Kol Saati",
+    "category": "GİYİM",
+    "emoji": "⌚",
+    "variants": [{"id": "giyim_025_v1", "label": "Çelik Kordon", "avg30Days": 1550.0, "offers": [
+      {"storeName": "DeFacto", "price": 1199.0, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "LC Waikiki", "price": 1249.0, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Koton", "price": 1299.0, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false},
+      {"storeName": "Mavi", "price": 1999.0, "channel": "Online & Mağaza", "lastChecked": "12/2026", "isVerified": false}
+    ]}]
+  },
+  {
     "id": "kozmetik_001",
     "groupTitle": "Bioderma Sensibio H2O Miseller Su",
     "category": "KOZMETİK",
@@ -398,85 +938,3 @@
   {
     "id": "kozmetik_004",
     "groupTitle": "CeraVe Nemlendirici Losyon",
-    "category": "KOZMETİK",
-    "emoji": "🧴",
-    "variants": [{"id": "kozmetik_004_v1", "label": "236 ml", "avg30Days": 529.0, "offers": [
-      {"storeName": "Gratis", "price": 449.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Watsons", "price": 469.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Rossmann", "price": 459.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Sephora", "price": 629.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
-    ]}]
-  },
-  {
-    "id": "kozmetik_005",
-    "groupTitle": "Maybelline Lash Sensational Maskara",
-    "category": "KOZMETİK",
-    "emoji": "💄",
-    "variants": [{"id": "kozmetik_005_v1", "label": "Standart", "avg30Days": 449.0, "offers": [
-      {"storeName": "Gratis", "price": 369.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Watsons", "price": 389.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Rossmann", "price": 379.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Sephora", "price": 529.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
-    ]}]
-  },
-  {
-    "id": "kozmetik_006",
-    "groupTitle": "L'Oréal Elseve Hydra Hyaluronic Şampuan",
-    "category": "KOZMETİK",
-    "emoji": "🧴",
-    "variants": [{"id": "kozmetik_006_v1", "label": "400 ml", "avg30Days": 269.0, "offers": [
-      {"storeName": "Gratis", "price": 219.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Watsons", "price": 239.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Rossmann", "price": 229.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Sephora", "price": 339.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
-    ]}]
-  },
-  {
-    "id": "kozmetik_007",
-    "groupTitle": "Garnier C Vitamini Aydınlatıcı Serum",
-    "category": "KOZMETİK",
-    "emoji": "🍊",
-    "variants": [{"id": "kozmetik_007_v1", "label": "30 ml", "avg30Days": 429.0, "offers": [
-      {"storeName": "Gratis", "price": 359.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Watsons", "price": 389.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Rossmann", "price": 369.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Sephora", "price": 549.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
-    ]}]
-  },
-  {
-    "id": "kozmetik_008",
-    "groupTitle": "Nivea Soft Nemlendirici Krem",
-    "category": "KOZMETİK",
-    "emoji": "🤍",
-    "variants": [{"id": "kozmetik_008_v1", "label": "300 ml", "avg30Days": 249.0, "offers": [
-      {"storeName": "Gratis", "price": 199.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Watsons", "price": 219.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Rossmann", "price": 209.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Sephora", "price": 319.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
-    ]}]
-  },
-  {
-    "id": "kozmetik_009",
-    "groupTitle": "Kérastase Elixir Ultime Saç Yağı",
-    "category": "KOZMETİK",
-    "emoji": "💆",
-    "variants": [{"id": "kozmetik_009_v1", "label": "100 ml", "avg30Days": 1799.0, "offers": [
-      {"storeName": "Gratis", "price": 1599.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Watsons", "price": 1649.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Rossmann", "price": 1629.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Sephora", "price": 1899.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
-    ]}]
-  },
-  {
-    "id": "kozmetik_010",
-    "groupTitle": "Rexona Clinical Protection Roll-on",
-    "category": "KOZMETİK",
-    "emoji": "🌿",
-    "variants": [{"id": "kozmetik_010_v1", "label": "50 ml", "avg30Days": 229.0, "offers": [
-      {"storeName": "Gratis", "price": 189.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Watsons", "price": 209.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Rossmann", "price": 199.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false},
-      {"storeName": "Sephora", "price": 299.0, "channel": "Mağaza & Online", "lastChecked": "12/2026", "isVerified": false}
-    ]}]
-  }
-]
