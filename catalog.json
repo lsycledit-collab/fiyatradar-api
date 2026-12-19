@@ -1,0 +1,54 @@
+[
+  {
+    "id": "water_15l",
+    "groupTitle": "İçme Suyu (5L)",
+    "category": "MARKET",
+    "emoji": "💧",
+    "variants": [
+      {
+        "id": "water_5l",
+        "label": "5 Litre Pet Su",
+        "avg30Days": 24.0,
+        "offers": [
+          {"storeName": "BİM", "price": 21.50, "channel": "Mağaza", "lastChecked": "güncel", "isVerified": true},
+          {"storeName": "A101", "price": 22.00, "channel": "Mağaza", "lastChecked": "güncel", "isVerified": true},
+          {"storeName": "ŞOK", "price": 22.50, "channel": "Mağaza", "lastChecked": "güncel", "isVerified": true},
+          {"storeName": "Migros", "price": 25.50, "channel": "Online & Mağaza", "lastChecked": "güncel", "isVerified": true}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "milk_1l",
+    "groupTitle": "1 Litre Süt",
+    "category": "MARKET",
+    "emoji": "🥛",
+    "variants": [
+      {
+        "id": "sutas_1l",
+        "label": "Sütaş Tam Yağlı 1L",
+        "avg30Days": 34.5,
+        "offers": [
+          {"storeName": "A101", "price": 31.90, "channel": "Mağaza", "lastChecked": "güncel", "isVerified": true},
+          {"storeName": "Migros", "price": 35.95, "channel": "Online & Mağaza", "lastChecked": "güncel", "isVerified": true}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "iphone_16_pro",
+    "groupTitle": "iPhone 16 Pro",
+    "category": "ELEKTRONİK",
+    "emoji": "📱",
+    "variants": [
+      {
+        "id": "ip16p_128",
+        "label": "128 GB Sıfır",
+        "avg30Days": 76500.0,
+        "offers": [
+          {"storeName": "Trendyol", "price": 74999.0, "channel": "Online", "lastChecked": "güncel", "isVerified": true}
+        ]
+      }
+    ]
+  }
+]
